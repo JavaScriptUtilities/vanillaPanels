@@ -20,3 +20,17 @@ Add simple panels to your website
     </div>
 </div>
 ```
+
+## Focus on open
+
+Add `data-panel-focus` on `[data-panel]` (or on `[data-build-panel]`) to move focus inside the panel when it opens. Focus goes back to the previous element on close.
+
+```html
+<!-- Focus a specific element -->
+<div class="panel-wrapper" data-panel="search" data-panel-focus="input[type=search]" aria-hidden="true" data-panel-open="false">...</div>
+
+<!-- Empty value : focus the first focusable element -->
+<div class="panel-wrapper" data-panel="menu" data-panel-focus aria-hidden="true" data-panel-open="false">...</div>
+```
+
+Closed panels are `inert` and `aria-hidden="true"`.
